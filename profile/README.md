@@ -67,11 +67,11 @@ Designed as a strict **multi-tenant, two-app / one-API / one-database** monorepo
 
 | Member | Name | Role & Owned Domain | GitHub |
 |---|---|---|---|
-| **Member 01** | **Ishara** (Team Lead) | Database & Prisma Architecture, Tenant/Org Lifecycle, `Customer Super Admin` | [@Ishara2004](https://github.com/Ishara2004) |
-| **Member 02** | **Sithira** | Shared AuthN/AuthZ (MFA & RBAC), Data Sources & Semantic Mapping, `Customer Admin` | — |
-| **Member 03** | **Madhura** | Deterministic KPI Engine, Dashboards, Subscriptions & PayHere Billing, `Customer Team Leader` | [@Madhuravishan](https://github.com/Madhuravishan) |
-| **Member 04** | **Thiseni** | Alert Lifecycle, Mandatory Follow-Up, Reports & `AuditEvent` Views, `Customer Member` | — |
-| **Member 05** | **Sahanmi** | Advisory OpenAI Adapter, Anomaly Detection, Worker/Scheduler & `Control Console` | — |
+| **Member 01** | **Ishara Kariyawasam** (Team Lead) | Database & Prisma Architecture, Tenant/Org Lifecycle, `Customer Super Admin` | [@Ishara2004](https://github.com/Ishara2004) |
+| **Member 02** | **Sithira** | Shared AuthN/AuthZ (MFA & RBAC), Data Sources & Semantic Mapping, `Customer Admin` | [@sithiraRandula](https://github.com/sithiraRandula) |
+| **Member 03** | **Madhura Ravishan Abeywickrama** | Deterministic KPI Engine, Dashboards, Subscriptions & PayHere Billing, `Customer Team Leader` | [@Madhuravishan](https://github.com/Madhuravishan) |
+| **Member 04** | **Thiseni** | Alert Lifecycle, Mandatory Follow-Up, Reports & `AuditEvent` Views, `Customer Member` | [@Thiseni-Nuda](https://github.com/Thiseni-Nuda) |
+| **Member 05** | **Sahanmi Wijesiriwardhana** | Advisory OpenAI Adapter, Anomaly Detection, Worker/Scheduler & `Control Console` | [@Sahanmi2022](https://github.com/Sahanmi2022) |
 
 ---
 
