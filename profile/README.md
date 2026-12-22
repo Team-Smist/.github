@@ -20,6 +20,8 @@
 
 ## Project Overview
 
+> **Note:** The `NUWERAA` source repository is currently **private** for academic evaluation purposes. Access has been granted to our project supervisors and evaluation panel.
+
 **NUWERAA** is an **AI-Enabled Unified Multi-Source KPI Dashboard Platform** engineered by **Team Smist (Group 45)** at the **Faculty of Information Technology, University of Moratuwa**.
 
 Designed as a strict **multi-tenant, two-app / one-API / one-database** monorepo, NUWERAA unifies fragmented organizational data sources into deterministic, auditable KPI intelligence:
