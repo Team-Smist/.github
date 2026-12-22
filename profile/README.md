@@ -4,7 +4,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a5f,100:0ea5e9&height=220&section=header&text=NUWERAA&fontSize=64&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Team%20Smist%20%7C%20Group%2045%20%E2%80%A2%20Faculty%20of%20IT%2C%20University%20of%20Moratuwa&descAlignY=62&descSize=16" width="100%" alt="NUWERAA - Team Smist | Group 45 Banner" />
 
 <!-- Dynamic Typing Animation -->
-<a href="https://github.com/Team-Smist-45">
+<a href="https://github.com/Team-Smist">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=780&lines=AI-Enabled+Unified+Multi-Source+KPI+Dashboard+Platform;Multi-Tenant+NestJS+Modular+Monolith+%2B+PostgreSQL+18+%2B+Prisma+7;Deterministic+NUMERIC(20%2C6)+KPI+Engine+%26+Advisory+OpenAI+Insights;Built+by+Group+45+%40+Faculty+of+Information+Technology%2C+UoM" alt="Typing SVG" />
 </a>
 
@@ -67,11 +67,11 @@ Designed as a strict **multi-tenant, two-app / one-API / one-database** monorepo
 
 | Member | Name | Role & Owned Domain | GitHub |
 |---|---|---|---|
-| **Member 01** | `Team Lead / Member 01` | Database & Prisma Architecture, Tenant/Org Lifecycle, `Customer Super Admin` | [@handle-01](https://github.com/handle-01) |
-| **Member 02** | `Member 02` | Shared AuthN/AuthZ (MFA & RBAC), Data Sources & Semantic Mapping, `Customer Admin` | [@handle-02](https://github.com/handle-02) |
-| **Member 03** | `Member 03` | Deterministic KPI Engine, Dashboards, Subscriptions & PayHere Billing, `Customer Team Leader` | [@handle-03](https://github.com/handle-03) |
-| **Member 04** | `Member 04` | Alert Lifecycle, Mandatory Follow-Up, Reports & `AuditEvent` Views, `Customer Member` | [@handle-04](https://github.com/handle-04) |
-| **Member 05** | `Member 05` | Advisory OpenAI Adapter, Anomaly Detection, Worker/Scheduler & `Control Console` | [@handle-05](https://github.com/handle-05) |
+| **Member 01** | **Ishara** (Team Lead) | Database & Prisma Architecture, Tenant/Org Lifecycle, `Customer Super Admin` | [@Ishara2004](https://github.com/Ishara2004) |
+| **Member 02** | **Sithira** | Shared AuthN/AuthZ (MFA & RBAC), Data Sources & Semantic Mapping, `Customer Admin` | — |
+| **Member 03** | **Madhura** | Deterministic KPI Engine, Dashboards, Subscriptions & PayHere Billing, `Customer Team Leader` | [@Madhuravishan](https://github.com/Madhuravishan) |
+| **Member 04** | **Thiseni** | Alert Lifecycle, Mandatory Follow-Up, Reports & `AuditEvent` Views, `Customer Member` | — |
+| **Member 05** | **Sahanmi** | Advisory OpenAI Adapter, Anomaly Detection, Worker/Scheduler & `Control Console` | — |
 
 ---
 
