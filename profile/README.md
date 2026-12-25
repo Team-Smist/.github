@@ -1,17 +1,17 @@
 <div align="center">
 
 <!-- Animated Header -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a5f,100:0ea5e9&height=220&section=header&text=NUWERAA&fontSize=64&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Team%20Smist%20%7C%20Group%2045%20%E2%80%A2%20Faculty%20of%20IT%2C%20University%20of%20Moratuwa&descAlignY=62&descSize=16" width="100%" alt="NUWERAA - Team Smist | Group 45 Banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a5f,100:0ea5e9&height=220&section=header&text=NUWERAA&fontSize=64&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Team%20Smist%20%7C%20Group%2043%20%E2%80%A2%20Faculty%20of%20IT%2C%20University%20of%20Moratuwa&descAlignY=62&descSize=16" width="100%" alt="NUWERAA - Team Smist | Group 43 Banner" />
 
 <!-- Dynamic Typing Animation -->
 <a href="https://github.com/Team-Smist">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=780&lines=AI-Enabled+Unified+Multi-Source+KPI+Dashboard+Platform;Multi-Tenant+NestJS+Modular+Monolith+%2B+PostgreSQL+18+%2B+Prisma+7;Deterministic+NUMERIC(20%2C6)+KPI+Engine+%26+Advisory+OpenAI+Insights;Built+by+Group+45+%40+Faculty+of+Information+Technology%2C+UoM" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=780&lines=AI-Enabled+Unified+Multi-Source+KPI+Dashboard+Platform;Multi-Tenant+NestJS+Modular+Monolith+%2B+PostgreSQL+18+%2B+Prisma+7;Deterministic+NUMERIC(20%2C6)+KPI+Engine+%26+Advisory+OpenAI+Insights;Built+by+Group+43+%40+Faculty+of+Information+Technology%2C+UoM" alt="Typing SVG" />
 </a>
 
 <br />
 
 <img src="https://img.shields.io/badge/University%20of%20Moratuwa-Faculty%20of%20IT-0f172a?style=flat-square&logo=academia&logoColor=38bdf8" alt="University of Moratuwa - Faculty of IT" />
-<img src="https://img.shields.io/badge/Team%20Smist-Group%2045-1e3a5f?style=flat-square&logo=github&logoColor=ffffff" alt="Team Smist Group 45" />
+<img src="https://img.shields.io/badge/Team%20Smist-Group%2043-1e3a5f?style=flat-square&logo=github&logoColor=ffffff" alt="Team Smist Group 43" />
 <img src="https://img.shields.io/badge/Architecture-Modular%20Monolith-0ea5e9?style=flat-square" alt="Modular Monolith" />
 
 </div>
@@ -65,7 +65,7 @@ Designed as a strict **multi-tenant, two-app / one-API / one-database** monorepo
 
 ---
 
-## Team Smist — Group 45
+## Team Smist — Group 43
 
 | Member | Name | Role & Owned Domain | GitHub |
 |---|---|---|---|
